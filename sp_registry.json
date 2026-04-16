@@ -1,0 +1,4 @@
+{
+  "_comment": "Registered Service Providers. Each entry names an SP by entityID and points to its signing certificate (PEM). When REQUIRE_SIGNED_AUTHN_REQUESTS is true, only SPs listed here can initiate SSO, and their AuthnRequests must be signed with the matching key.",
+  "service_providers": []
+}

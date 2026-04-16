@@ -1,0 +1,6 @@
+[
+  {
+    "url": "http://localhost:9000/webhook",
+    "events": ["user.deleted", "user.deactivated"]
+  }
+]

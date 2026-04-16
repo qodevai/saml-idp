@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}IdP Login{% endblock %}
+{% block body %}
+  <h1>SAML IdP Login</h1>
+  {% if error %}
+    <p class="error">{{ error }}</p>
+  {% endif %}
+  <form method="POST" action="/sso/login">
+    <label>Email<input type="email" name="email" required autofocus></label>
+    <label>Password<input type="password" name="password" required></label>
+    <input type="hidden" name="SAMLRequest" value="{{ saml_request }}">
+    <input type="hidden" name="RelayState" value="{{ relay_state }}">
+    <button type="submit">Sign In</button>
+  </form>
+{% endblock %}

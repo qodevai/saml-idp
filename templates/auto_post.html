@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Redirecting…</title></head>
+<body onload="document.forms[0].submit()">
+  <noscript><p>JavaScript is required. Click the button below.</p></noscript>
+  <form method="POST" action="{{ acs_url }}">
+    <input type="hidden" name="SAMLResponse" value="{{ saml_response }}">
+    <input type="hidden" name="RelayState" value="{{ relay_state }}">
+    <noscript><button type="submit">Continue</button></noscript>
+  </form>
+</body>
+</html>
